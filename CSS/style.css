@@ -1,0 +1,95 @@
+body {
+    background-color: #f7ecde;
+    font-family: "PT Sans Caption", sans-serif;
+}
+/* ===== Title ===== */
+h1 {
+    font-family: "Pacifico", cursive;
+    color: #352e28;
+    isolation: isolate;
+    font-size: 50px;
+    position: relative;
+    display: inline-block;
+}
+h1::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 25%;
+    background-color: #fec260;
+    left: 0;
+    bottom: 8px;
+    z-index: -1;
+    transition: all 0.3s;
+}
+h1:hover::after {
+    height: 50%;
+}
+h4 {
+    font-family: "Righteous", cursive;
+    font-size: 25px;
+    background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+/* ===== Card ===== */
+.card {
+    border-top: 2px dotted black;
+    border-bottom: 2px dotted black;
+    background-color: transparent;
+}
+/* ===== Submit Button ===== */
+.btn-submit {
+    background-color: #d1512d;
+    color: white;
+    padding: 8px 40px;
+    border: none;
+}
+.btn-submit:hover {
+    background-color: #bb4120;
+    color: white;
+}
+/* ===== Table ===== */
+table {
+    background-color: white;
+}
+.table-light th {
+     color: #212529 !important;
+}
+/* ===== Icons hover effect ===== */
+.fa-trash:hover {
+    animation: shake 0.5s;
+}
+.dotted-separator {
+    border-top: 2px dotted #352e28;
+    margin: 20px 0;
+    width: 100%;
+}
+.form-control {
+    border-radius: 5px;         
+    padding: 8px 12px;
+    transition: all 0.3s ease;
+}
+.form-control:focus {
+    outline: none;             
+    box-shadow: none;          
+    box-shadow: #fec260;
+    border-color:#fec260;     
+}
+@keyframes shake {
+    0% {
+        transform: translateX(0);
+    }
+    25% {
+        transform: translateX(-3px);
+    }
+    50% {
+        transform: translateX(3px);
+    }
+    75% {
+        transform: translateX(-3px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
